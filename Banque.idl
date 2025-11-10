@@ -1,0 +1,19 @@
+module corbaBanque {// Module : équivalent d'un package en Java
+
+    struct Compte {
+        long code;
+        float solde;
+    };
+
+    typedef sequence<Compte> tabComptes;
+
+    interface IBanqueRemote {// Interface distante (service CORBA)
+    // Déclare toutes les méthodes que le client peut appeler
+        void creerCompte(in Compte cpte);
+        void verser(in float mt, in long code);
+        void retirer(in float mt, in long code);
+        Compte getCompte(in long code);
+        tabComptes getComptes();
+        double conversion(in float mt);
+    };
+};
