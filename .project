@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
+<<<<<<< HEAD
 	<name>TP5_CorbaBanque_Client</name>
+=======
+	<name>TP5_CorbaBanque_Server</name>
+>>>>>>> 9e01357de18dc884967a907603dcbb2b36a1f89e
 	<comment></comment>
 	<projects>
 	</projects>
